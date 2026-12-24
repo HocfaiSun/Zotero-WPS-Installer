@@ -4,8 +4,8 @@
 
 <p align="center">
     <sub>
-        <b href="tutorial_for_mac.md">Mac教程</b> &middot;
-        <a href="tutorial_for_win.md">Win教程</a> 
+        <b href="README.md">Mac教程</b> &middot;
+        <a href="README_win.md">Win教程</a> 
     </sub>
 </p>
 
