@@ -37,7 +37,7 @@
 
 <p align="center">
   <img src="docs/fig3_mac.png" width="550" alt=""><br>
-  <sub>图3. 软件安装界面</sub>
+  <sub>图3. 安全性设置界面</sub>
 </p>
 
 ### 2.2.Zotero WPS 加载项的安装/修复
