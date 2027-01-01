@@ -13,6 +13,9 @@
     <a href="https://github.com/HocfaiSun/Zotero-WPS-Installer/releases/tag/Zotero_WPS_Installer_0.1.1"><img src="https://img.shields.io/badge/下载%20Zotero WPS%20工具-111111?style=for-the-badge" alt="下载Zotero插件 (64-bit)" height="36"></a>
 </p>
 
+## 更新日誌
+【2027.01.01】Zotero WPS Installer 0.1.2 版本已更新，已適配 Zotero 11.0.1 版本。
+
 ## 1.工具安装
 无需安装，只需双击已下载的`Zotero-WPS-Installer-0.1.1-windows-x64.exe`，会显示以下界面（图1）。
 
