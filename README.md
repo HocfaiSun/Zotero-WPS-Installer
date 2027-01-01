@@ -14,7 +14,7 @@
 </p>
 
 ## 更新日志
-2027.01.01 Zotero WPS Installer 0.1.2 版本已更新，已适配 Zotero 11.0.1 版本。
+【2027.01.01】Zotero WPS Installer 0.1.2 版本已更新，已适配 Zotero 11.0.1 版本。
 
 ## 1.工具安装
 双击已下载的`Zotero-WPS-Installer-0.1.1-macos-arm64.dmg`，会显示以下界面（图1）。文件夹内包含三个文件，分别是`安装说明.txt`、`Applications`、`Zotero WPS Installer`。
